@@ -1,0 +1,13 @@
+$ python run.py 
+covertype medium gain 9 worst-case floor 5 certified corrections 4 PASS
+adult medium gain 3 worst-case floor -1 certified corrections 1 REVIEW
+california-housing mini gain 4.47359 worst-case floor -95.92681 certified corrections 0 REVIEW
+california-housing micro gain 4.47359 worst-case floor -95.92681 certified corrections 0 REVIEW
+california-housing medium gain 4.47459 worst-case floor -95.92581 certified corrections 0 REVIEW
+
+$ python run.py --changes 5
+covertype medium gain 9 worst-case floor -1 certified corrections 4 REVIEW
+adult medium gain 3 worst-case floor -7 certified corrections 1 REVIEW
+california-housing mini gain 4.47359 worst-case floor -246.52741 certified corrections 0 REVIEW
+california-housing micro gain 4.47359 worst-case floor -246.52741 certified corrections 0 REVIEW
+california-housing medium gain 4.47459 worst-case floor -246.52641 certified corrections 0 REVIEW
